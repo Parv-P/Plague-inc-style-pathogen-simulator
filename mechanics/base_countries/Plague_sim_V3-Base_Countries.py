@@ -1,6 +1,6 @@
 import time
 import random
-from PS_Countries import AllCountries
+from PSV3_Countries import AllCountries
 
 AllCountries = AllCountries()
 days = 1
