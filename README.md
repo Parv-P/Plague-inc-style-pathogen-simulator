@@ -8,3 +8,7 @@ KEY FEATURES DONE:
 Base infectivity system,
 Base lethality system,
 Base country systems
+
+Progress speed:
+
+Yeah its slow i have school :(
