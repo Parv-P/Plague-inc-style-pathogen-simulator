@@ -1,4 +1,4 @@
-from PS_Pathogen import Pathogen
+from PSV3_Pathogen import Pathogen
 import random
 
 class Countries:
