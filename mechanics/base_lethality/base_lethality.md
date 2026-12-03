@@ -1,5 +1,5 @@
 # Base lethality
-The base lethality is added to the initial version, with the win condition changed from "everyone infected" to "everyone dead":
+The base lethality is added to the initial version, adding lethality to the simulator and changed the the win condition changed from "everyone infected" to "everyone dead"
 
 variables: added all the needed variables for lethality (and other ones for symptoms)
 
