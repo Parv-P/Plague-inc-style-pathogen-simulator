@@ -19,4 +19,4 @@ Functions: just keywords that have a certain role, like print showing something 
 
 lines 18 - 32: has 3 lines to show the base vairables, stops for 3 seconds, and then runs a loop, the loop calculates the new infected people, makes the change and thenshows it to you using Stats, but if everyone is infected the code stops and shows you how many days it took for everyone to get infected
 
-*`just note, you see an f before the string in every line with print that uses a variable, you might have been taught to do it like this ("hello", name), but f strings (the name of the strings with an f in front) lets you change it to this: (f"hello {name}"), way more useable, meaning its just better`*
+*`just note, you see an f before the string in every line with print that uses a variable, you might have been taught to do it like this ("hello", name), but f strings (the name ofstrings with an f in front) lets you change it to this: (f"hello {name}"), way more useable, meaning its just better`*
