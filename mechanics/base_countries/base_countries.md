@@ -1,42 +1,25 @@
 # Base countries
 
-The project is now split up into 3 programs, here is what each program does:
+The project now has two countries, each with their own populations, but it has 3 programs running now, and it will look weird looking at them, so i will go over all programs so you know whats going on
 
-PSV3_Pathogen:
+# EXPLAINING NEW CLASSES AND CHANGES
 
-The code for the pathogen is now moved and set out as functions:
+Starting off with PSV3_Pathogen:
 
-__init__: initiates the pathogen class and all the variables related to the pathogen are set up
+It has the old pathogen code and a new `__init__` thing, the thing allows the program to collect all it needs to act as if the class is part of the main program by collecting everything it needs and sending them to self (self is essentially just the program storing variables that any function can call on, just needs self) 
 
-Infect: the related code and formulas from Plague_Sim is moved to this function and it returns the variables healthy and infected so the main code gets the values for both variables
+and for the other two, they hold the code for infections and deaths, just here now to make the other code look cleaner
 
-KilL: the related code and formulas from Plague_Sim is also moved to this function and it returns the variables infected and dead so the main code gets the values for these variables as well
+and next PSV3_Countries:
 
-PSV3_Countries:
+AND LOOK YOU CAN IMPORT CLASSES FROM YOUR FILES LOOK AT THAT
 
-These 2 classes are used to control the functions for the new countries feature:
+but being serious its an initiate function and two other functions
 
-Countries: __init__: initiates the countries class (or a specific country) and all variable related to the country is set up
+the two functions are pathogen processes (essentially the pathogen being a pathogen) and a weird pathogen spread here function, the weird pathogen spread here function is essentially the program infecting a few people for when the pathogen spreads to the country
 
-Countries: PathogenProcess: holds the main pathogen processes so the main program works normally
+and there is another class, all countries, has everything required for the countries: spread (rolls for a 1 in 20 chance of the pathogen spreading, then picks a random country, uses the spread function to make the pathogen spread to the other country, update is using the pathogen processes function on every country, print total which works like the old stats function, and a store total function which stores the total instead of printing it
 
-Countries: PathogenSpreadHere: has the function that lets the countries act as its own countries rather than 1 whole country or a country that doesent get affected entirely
+and finally the main program, it uses the new classes, stats chopped in half, pathogen processes one line
 
-AllCountries: __init__: initiates countries UK and USA and has the class set up for both countries and both put in a list to determine if there are any people infected there
-
-AllCountries: Spread: holds the function that holds the feature of the pathogen spreading from country to country
-
-AllCountries: Update: updates the amt healthy, infected and dead for every country
-
-AllCountries: PrintTotal and StoreTotal: both functions collect the amt healthy, infected and dead from every country then PrintTotal prints the totals for all three conditions and StoreTotal returns the values to be stored inside the main program
-
-Plague_Sim_V3: 
-
-The code has changed a lot to make use of the three classes:
-
-Variables: totalHealthy, totalInfected and totalDead are in one line so the values are returned properly
-
-Stats: uses the PrintTotal funtion and adds the days passed onto it, with updating the day as well
-
-The main loop: the code is now just the Update function and StoreTotal functions with the win conditon (and a new one for the only time where the pathogen loses): the same win condition (pathogen wipes out humanity) and a new win condition (pathogen burns itself out by killing all people that is infected)
-
+*`if you dont know what is going on, go check out base_infectivity then base_lethality to get context`*
