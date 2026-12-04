@@ -1,5 +1,4 @@
 import time
-import random
 from PSV3_Countries import AllCountries
 
 AllCountries = AllCountries()
